@@ -6,6 +6,10 @@ http://daringfireball.net/projects/markdown/
 
 ## EuPathDB Tomcat Instance Framework
 
+> **Retired.** The framework is now installed and managed entirely by the
+> [puppet-tcif](https://github.com/VEuPathDB/puppet-tcif) module.
+> The last RPM release of this repository is 2.5.2.
+
 ### Background
 
 The EuPathDB tomcat-instance-framework allows easy setup and management of multiple Apache Tomcat instances from one or more binary installations. It was originally developed to support WDK-based installations for the EuPathDB-BRC project but we have found it versatile enough to be used for any web application in Tomcat.

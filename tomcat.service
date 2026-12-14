@@ -1,9 +1,9 @@
 [Unit]
 Description=Tomcat Instance Framework
-After=mariadb.service
-After=mysqld.service
-After=oradb.service
-After=postgresql.service
+RequiresMountsFor=/var/www
+
+Wants=network-online.target
+After=network-online.target
 
 [Service]
 Type=oneshot
@@ -12,8 +12,6 @@ RemainAfterExit=yes
 ExecStart=/usr/bin/instance_manager start all
 ExecReload=/usr/bin/instance_manager reload all
 ExecStop=/usr/bin/instance_manager stop all
-StandardOutput=syslog
-StandardError=syslog
 
 [Install]
 WantedBy=multi-user.target
